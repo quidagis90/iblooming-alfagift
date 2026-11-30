@@ -3719,7 +3719,7 @@ body{display:block!important}
   <div class="ustat" role="tablist" aria-label="User status"><button type="button" role="tab" data-us="new" class="on">Guest</button><button type="button" role="tab" data-us="in">Existing account</button></div>
   <p class="usnote" id="usNote"></p>
   <h4>Screens</h4>
-  <ol class="steps" id="steps"><li><button type="button" data-step="alfa"><b>1</b><span>Alfagift homepage<small>With the iBlooming banner</small></span><i aria-hidden="true">›</i></button><div class="sub row" role="group" aria-label="Alfagift login state"><button type="button" class="chip" data-alfa="out">Not logged in<small>Banner opens Login page</small></button><button type="button" class="chip" data-alfa="in">Logged in<small>Banner opens Home or Chat</small></button></div></li><li><button type="button" data-step="login"><b>2</b><span>iBlooming Login page<small data-g="Start here. Continue as guest" data-i="Start here. Log in, link Alfagift, or sign up">Start here. Continue as guest</small></span><i aria-hidden="true">›</i></button><div class="sub"><div class="grp" data-grp="guest"><p class="k">Guest</p><button type="button" data-flow="guest"><b>G</b><span>Continue as guest<small>iBommie questions → chart + WoWo reveal → Guest Home</small></span><i aria-hidden="true">›</i></button></div><div class="grp" data-grp="in"><p class="k">Existing account</p><button type="button" data-flow="login"><b>A</b><span>Login with iBlooming account<small>Login → Home (Welcome back)</small></span><i aria-hidden="true">›</i></button><button type="button" data-flow="merge"><b>B</b><span>Login with Alfagift (merge)<small>Same email → Account found → Link → Binding code → Home</small></span><i aria-hidden="true">›</i></button><button type="button" data-flow="new"><b>C</b><span>Create a new iBlooming account<small>Sign up → iBommie questions → chart + WoWo reveal → Home</small></span><i aria-hidden="true">›</i></button></div></div></li><li><button type="button" data-step="home"><b>3</b><span>iBlooming Homepage<small data-g="Guest Home, with Login prompt" data-i="Logged-in Home">Guest Home, with Login prompt</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="aireport"><b>4</b><span>AI Report<small data-g="As a guest: browse reports" data-i="Available, Purchased, report detail">As a guest: browse reports</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="chat"><b>5</b><span>Bommie Chat<small data-g="Chat with WoWo as a guest" data-i="Chat with WoWo, hold the mic to talk">Chat with WoWo as a guest</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="notif"><b>6</b><span>Notifications<small data-g="Guest notifications" data-i="Points, missions, reports, promos">Guest notifications</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="me"><b>7</b><span>Profile<small data-g="Guest profile, with Login prompt" data-i="Account, help, logout">Guest profile, with Login prompt</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" class="tourbtn" id="startTour"><b>★</b><span>Start an App Tour<small>Welcome pop-up and Home tour. AI Report and Chat tours start on first visit</small></span><i aria-hidden="true">›</i></button></li></ol>
+  <ol class="steps" id="steps"><li><button type="button" data-step="alfa"><b>1</b><span>Alfagift homepage<small>With the iBlooming banner</small></span><i aria-hidden="true">›</i></button><div class="sub row" role="group" aria-label="Alfagift login state"><button type="button" class="chip" data-alfa="out"><span data-g="First Homepage Visit" data-i="Not logged in">First Homepage Visit</span><small data-g="Banner opens Login page" data-i="Banner opens Login page">Banner opens Login page</small></button><button type="button" class="chip" data-alfa="in"><span data-g="Returning Visit" data-i="Logged in">Returning Visit</span><small data-g="Banner opens Guest Home or Chat" data-i="Banner opens Home or Chat">Banner opens Guest Home or Chat</small></button></div></li><li><button type="button" data-step="login"><b>2</b><span>iBlooming Login page<small data-g="Start here. Continue as guest" data-i="Start here. Log in, link Alfagift, or sign up">Start here. Continue as guest</small></span><i aria-hidden="true">›</i></button><div class="sub"><div class="grp" data-grp="guest"><p class="k">Guest</p><button type="button" data-flow="guest"><b>G</b><span>Continue as guest<small>iBommie questions → chart + WoWo reveal → Guest Home</small></span><i aria-hidden="true">›</i></button></div><div class="grp" data-grp="in"><p class="k">Existing account</p><button type="button" data-flow="login"><b>A</b><span>Login with iBlooming account<small>Login → Home (Welcome back)</small></span><i aria-hidden="true">›</i></button><button type="button" data-flow="merge"><b>B</b><span>Login with Alfagift (merge)<small>Same email → Account found → Link → Binding code → Home. No match: Binding code → new account</small></span><i aria-hidden="true">›</i></button><button type="button" data-flow="new"><b>C</b><span>Create a new iBlooming account<small>Sign up → iBommie questions → chart + WoWo reveal → Home</small></span><i aria-hidden="true">›</i></button></div></div></li><li><button type="button" data-step="home"><b>3</b><span>iBlooming Homepage<small data-g="Guest Home, with Login prompt" data-i="Logged-in Home">Guest Home, with Login prompt</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="aireport"><b>4</b><span>AI Report<small data-g="As a guest: browse reports" data-i="Available, Purchased, report detail">As a guest: browse reports</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="chat"><b>5</b><span>Bommie Chat<small data-g="Chat with WoWo as a guest" data-i="Chat with WoWo, hold the mic to talk">Chat with WoWo as a guest</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="notif"><b>6</b><span>Notifications<small data-g="Guest notifications" data-i="Points, missions, reports, promos">Guest notifications</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" data-step="me"><b>7</b><span>Profile<small data-g="Guest profile, with Login prompt" data-i="Account, help, logout">Guest profile, with Login prompt</small></span><i aria-hidden="true">›</i></button></li><li><button type="button" class="tourbtn" id="startTour"><b>★</b><span>Start an App Tour<small>Welcome pop-up and Home tour. AI Report and Chat tours start on first visit</small></span><i aria-hidden="true">›</i></button></li></ol>
   <h4>Login scenario</h4>
   <label class="sw"><span>Alfagift phone/email matches an existing iBlooming account</span><input type="checkbox" id="cMatch" checked></label>
   <label class="sw"><span>Login password is correct</span><input type="checkbox" id="cPass" checked></label>
@@ -3789,7 +3789,9 @@ body{display:block!important}
   $('hShare').onclick = () => toast('Alfagift share sheet: send iBlooming to a friend or copy the link.');
   $('hRefresh').onclick = () => { const b = $('hRefresh'); b.classList.remove('spinning'); void b.offsetWidth; b.classList.add('spinning'); const top = stack[stack.length - 1]; if (top && !$('rep').classList.contains('on')) show(top); toast('Page refreshed'); };
   $('hClose').onclick = () => { closeMini(); toast('Closed by Alfagift. Progress is kept for next time.'); };
-  function setLoggedIn(v) { loggedIn = v; if (v) { usCat = 'in'; try { guestMode = false; guestDone = false; } catch (e) {} } typeof updUS === 'function' && updUS(); $('banBefore').hidden = v; $('banAfter').hidden = !v; $('openMini').hidden = v; $('openHome').hidden = !v; $('openChat').hidden = !v; document.querySelector('.hot-hint').textContent = v ? 'Left: Home · Right: BommieChat' : 'Tap the banner to open iBlooming'; }
+  function setLoggedIn(v) { loggedIn = v; if (v) { usCat = 'in'; try { guestMode = false; guestDone = false; } catch (e) {} } typeof updUS === 'function' && updUS(); updBanner(); }
+  function isReturning() { let g = false; try { g = guestDone; } catch (e) {} return loggedIn || (usCat === 'guest' && g); }
+  function updBanner() { const r = isReturning(); $('banBefore').hidden = r; $('banAfter').hidden = !r; $('openMini').hidden = r; $('openHome').hidden = !r; $('openChat').hidden = !r; document.querySelector('.hot-hint').textContent = r ? (loggedIn ? 'Left: Home · Right: BommieChat' : 'Left: Guest Home · Right: BommieChat') : 'Tap the banner to open iBlooming'; }
   function hideRep() { $('rep').classList.remove('on'); window.__rep && window.__rep.reset(); updateNav(); }
   const replaceTop = n => { stack[stack.length - 1] = n; show(n); };
 
@@ -3800,9 +3802,9 @@ body{display:block!important}
     mini.classList.add('open'); status.classList.remove('on-red');
     if (skipSplash) return;
     stack = ['opening']; show('opening'); { const f = $('openFafa'); const s = f.src; f.src = ''; f.src = s; }
-    clearT(); timer = setTimeout(() => { if (stack[0] === 'opening') { const d = loggedIn ? (openDest || 'home') : (guestDone ? 'demo' : 'welcome'); demoSeen = true; stack = d === 'chat' ? ['home', 'chat'] : [d]; openDest = null; if (d === 'chat') { fwd = []; show('chat'); return; } fwd = []; show(d); } }, 2300);
+    clearT(); timer = setTimeout(() => { if (stack[0] === 'opening') { const d = loggedIn ? (openDest || 'home') : (guestDone ? (openDest === 'chat' ? 'chat' : 'demo') : 'welcome'); demoSeen = true; stack = d === 'chat' ? [loggedIn ? 'home' : 'demo', 'chat'] : [d]; openDest = null; if (d === 'chat') { fwd = []; show('chat'); return; } fwd = []; show(d); } }, 2300);
   }
-  function closeMini() { try { if (stack[stack.length - 1] === 'chat') { chLeft = true; lastV = null; } chMenu(false); } catch (e) {} clearT(); closeSheet(); hideRep(); try { tourEnd(); $('tWel').classList.remove('on'); } catch (e) {} typeof muSet === 'function' && muPlaying && muSet(false); $('apop') && $('apop').classList.remove('on'); mini.classList.remove('open'); status.classList.add('on-red'); markJump('alfa'); }
+  function closeMini() { try { if (stack[stack.length - 1] === 'chat') { chLeft = true; lastV = null; } chMenu(false); } catch (e) {} clearT(); closeSheet(); hideRep(); try { tourEnd(); $('tWel').classList.remove('on'); } catch (e) {} typeof muSet === 'function' && muPlaying && muSet(false); $('apop') && $('apop').classList.remove('on'); updBanner(); mini.classList.remove('open'); status.classList.add('on-red'); markJump('alfa'); }
   $('openMini').onclick = () => openMini();
   let openDest = null;
   $('openHome').onclick = () => { openDest = 'home'; openMini(); };
@@ -3842,18 +3844,20 @@ body{display:block!important}
   $('pkGo').onclick = () => faceId(() => connect('login'));
 
   // Alfagift consent
-  $('afYes').onclick = () => { closeSheet(); if (!alfaFromSignup && $('cMatch').checked) go('found'); else connect('newAlfa'); };
+  $('afYes').onclick = () => { closeSheet(); if (!alfaFromSignup && $('cMatch').checked) go('found'); else otpStart('newAlfa'); };
   $('afNo').onclick = () => openSheet('shDeclined');
   $('decRetry').onclick = () => openSheet('shAlfa');
   $('decOther').onclick = () => closeSheet();
-  $('btnLink').onclick = () => { otpReset(); go('otp'); setTimeout(() => { const f = $('otpIn').querySelector('input'); f && f.focus(); }, 300); toast('Prototype: type any 5 digits.'); };
+  let otpMode = 'linked';
+  function otpStart(mode) { otpMode = mode; otpReset(); go('otp'); setTimeout(() => { const f = $('otpIn').querySelector('input'); f && f.focus(); }, 300); toast('Prototype: type any 5 digits.'); }
+  $('btnLink').onclick = () => otpStart('linked');
   // ===== Binding code (OTP) for Alfagift merge =====
   const otpBoxes = () => [...$('otpIn').querySelectorAll('input')];
   function otpReset() { clearTimeout(otpReset.t); otpBoxes().forEach(i => { i.value = ''; i.disabled = false; }); $('otpGo').classList.remove('ld'); $('otpGo').disabled = false; }
   function otpCheck() {
     const bx = otpBoxes(); if (!bx.every(i => /^\d$/.test(i.value))) return;
     bx.forEach(i => { i.disabled = true; i.blur(); }); const b = $('otpGo'); b.classList.add('ld'); b.disabled = true;
-    clearTimeout(otpReset.t); otpReset.t = setTimeout(() => { if (stack[stack.length - 1] === 'otp') connect('linked', true); }, 1600);
+    clearTimeout(otpReset.t); otpReset.t = setTimeout(() => { if (stack[stack.length - 1] === 'otp') connect(otpMode, true); }, 1600);
   }
   $('otpIn').addEventListener('input', e => {
     const i = e.target, bx = otpBoxes(), k = bx.indexOf(i); let v = i.value.replace(/\D/g, '');
@@ -3869,7 +3873,9 @@ body{display:block!important}
   // Connecting
   function connect(result, quick) {
     const fromGuest = !loggedIn && guestDone;
-    if (quick) { clearT(); if (fromGuest) { guestLogin(false); return; } setLoggedIn(true); stack = ['home']; fwd = []; show('home'); autoWelcome(false); return; }
+    if (quick) { clearT(); const isNew = result === 'new' || result === 'newAlfa'; if (fromGuest) { guestLogin(isNew); return; }
+      if (isNew) { window.__welNew = true; stack = []; fwd = []; startQ(); return; }
+      setLoggedIn(true); stack = ['home']; fwd = []; show('home'); autoWelcome(false); return; }
     const img = $('connAnim'); img.src = ''; img.src = $('openFafa').src; // restart animation
     $('connText').textContent = result === 'linked' ? 'Linking your accounts...' : 'Connecting your account...';
     go('connecting');
@@ -4171,8 +4177,8 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
   let bloom = 90; const memPts = {}; let ptsT = [];
   const today = () => new Date().toISOString().slice(0, 10);
   const pKey = f => 'ibl-pts-' + f + '-' + today();
-  const ptsSeen = f => { if (memPts[pKey(f)]) return true; try { return localStorage.getItem(pKey(f)) === '1'; } catch (e) { return false; } };
-  const ptsMark = f => { memPts[pKey(f)] = 1; try { localStorage.setItem(pKey(f), '1'); } catch (e) {} };
+  const ptsSeen = f => !!memPts[pKey(f)];
+  const ptsMark = f => { memPts[pKey(f)] = 1; };
   function ptsClearAll() { Object.keys(memPts).forEach(k => delete memPts[k]); try { Object.keys(localStorage).filter(k => k.startsWith('ibl-pts-')).forEach(k => localStorage.removeItem(k)); } catch (e) {} }
   function updBloom() { document.querySelectorAll('[data-bloom]').forEach(el => el.textContent = Math.min(bloom, 100)); const C = 2 * Math.PI * 21.6667; document.querySelectorAll('[data-bloomring]').forEach(c => c.setAttribute('stroke-dasharray', (C * Math.min(bloom, 100) / 100).toFixed(2) + ' ' + C.toFixed(2))); }
   function hidePts() { document.querySelectorAll('.pts.on').forEach(p => p.classList.remove('on')); }
@@ -4211,11 +4217,11 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
 
 
   // Daily missions on Home (Alt 5)
-  let missionsDone = 2; try { bfmShop = false; bfmDone = false; const r = $('bfmRow'); r.classList.remove('done'); r.querySelector('img.c').src = mini.querySelector('.h2-mr img.c').src; $('bfmPts').classList.remove('on'); mini.querySelectorAll('.shop.nudge').forEach(x => x.classList.remove('nudge')); } catch (e) {} try { guestMode = false; guestDone = false; } catch (e) {} try { updBadge(); chSessions.length = 0; chLeft = false; } catch (e) {} try { msReset(); mini.classList.remove('fr-seen'); window.__barPending = false; nextMission(false); } catch (e) {} try { tourSeen = false; tourAuto = false; Object.keys(tSeen).forEach(k => delete tSeen[k]); } catch (e) {} try { nfTab('all'); document.querySelectorAll('#nfList .nf-it').forEach((it, i) => it.classList.toggle('unread', i < 3)); setTimeout(updBadge, 0);  bought.clear(); $('arBoughtList').innerHTML = ''; document.querySelectorAll('[data-buy]').forEach(x => { x.textContent = 'Buy Now'; x.classList.remove('own'); }); arTab('avail'); chReset(); } catch (e) {}
+  let missionsDone = 2; try { bfmShop = false; bfmDone = false; ['bfmRow', 'gBfm'].forEach(id => { const r = $(id); r.classList.remove('done'); r.querySelector('img.c').src = mini.querySelector('.h2-mr img.c').src; }); $('gBfmPts') && $('gBfmPts').classList.remove('on'); $('bfmPts').classList.remove('on'); mini.querySelectorAll('.shop.nudge').forEach(x => x.classList.remove('nudge')); } catch (e) {} try { guestMode = false; guestDone = false; } catch (e) {} try { updBadge(); chSessions.length = 0; chLeft = false; } catch (e) {} try { msReset(); mini.classList.remove('fr-seen'); window.__barPending = false; nextMission(false); } catch (e) {} try { tourSeen = false; tourAuto = false; Object.keys(tSeen).forEach(k => delete tSeen[k]); } catch (e) {} try { nfTab('all'); document.querySelectorAll('#nfList .nf-it').forEach((it, i) => it.classList.toggle('unread', i < 3)); setTimeout(updBadge, 0);  bought.clear(); $('arBoughtList').innerHTML = ''; document.querySelectorAll('[data-buy]').forEach(x => { x.textContent = 'Buy Now'; x.classList.remove('own'); }); arTab('avail'); chReset(); } catch (e) {}
   function setMBar(fill, n) { const pg = fill.parentElement; pg.style.setProperty('--p', (n >= 6 ? 100 : 43.06 + (n - 2) * 14.235).toFixed(2) + '%'); pg.classList.toggle('full', n >= 6); }
   function updMissions() { $('h2Count').textContent = missionsDone + '/6'; setMBar($('h2Fill'), missionsDone); }
   mini.addEventListener('click', e => {
-    if (e.target.closest('#h2Start')) { e.stopPropagation(); if (missionsDone < 3) go('mission'); else toast('Learn 5 Minutes opens here. Finish it to reach 4 of 6.'); }
+    if (e.target.closest('#h2Start')) { e.stopPropagation(); if (!msDone) go('mission'); else toast('Learn 5 Minutes opens here. Finish it to reach ' + Math.min(6, missionsDone + 1) + ' of 6.'); }
     if (e.target.closest('.h2-b3')) { e.stopPropagation(); const vw = e.target.closest('.view'), sc = vw.querySelector('.hm-scroll'), t = vw.querySelector('.h2-pb img'); const k = scr.getBoundingClientRect().width / scr.offsetWidth; sc.scrollTo({ top: sc.scrollTop + (t.getBoundingClientRect().top - sc.getBoundingClientRect().top) / k - 16, behavior: 'smooth' }); return; }
     const pb = e.target.closest('.h2-pb img'); if (pb) { e.stopPropagation(); const i = [...pb.parentNode.querySelectorAll('img')].indexOf(pb); if (i === 0) openPL('snack'); else if (i === 1) openPL('frozen'); else toast('Opens this Alfagift promotion.'); }
   }, true);
@@ -4395,7 +4401,9 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
   // ===== Info box: user status + main screens =====
   function updUS() {
     document.querySelectorAll('[data-us]').forEach(b => b.classList.toggle('on', (b.dataset.us === 'in') === (usCat === 'in')));
-    document.querySelectorAll('[data-alfa]').forEach(b => b.classList.toggle('on', (b.dataset.alfa === 'in') === loggedIn));
+    document.querySelectorAll('[data-alfa]').forEach(b => b.classList.toggle('on', (b.dataset.alfa === 'in') === isReturning()));
+    document.querySelectorAll('[data-alfa] [data-g]').forEach(s => s.textContent = usCat === 'in' ? s.dataset.i : s.dataset.g);
+    updBanner();
     document.querySelectorAll('#steps small[data-g]').forEach(s => s.textContent = usCat === 'in' ? s.dataset.i : s.dataset.g);
     document.querySelectorAll('#steps [data-grp=guest]').forEach(g => g.hidden = usCat === 'in');
     document.querySelectorAll('#steps [data-grp=in]').forEach(g => g.hidden = usCat !== 'in');
@@ -4423,9 +4431,10 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
   });
   document.querySelectorAll('[data-alfa]').forEach(b => b.onclick = () => {
     const v = b.dataset.alfa === 'in'; clearT(); closeSheet(); hideRep(); $('fiesta').classList.remove('on'); closeMini();
-    if (v) { usCat = 'in'; setLoggedIn(true); } else { guestMode = false; guestDone = false; setLoggedIn(false); }
+    if (usCat === 'guest') { guestMode = false; setLoggedIn(false); guestDone = v; }
+    else if (v) setLoggedIn(true); else { guestMode = false; guestDone = false; setLoggedIn(false); }
     updUS(); markJump('alfa');
-    toast(v ? 'Logged in: the banner opens Home (left) or Bommie Chat (right).' : 'Not logged in: the banner opens the iBlooming Login page.');
+    toast(usCat === 'guest' ? (v ? 'Returning Visit: the banner opens Guest Home (left) or Bommie Chat (right).' : 'First Homepage Visit: the banner opens the iBlooming Login page.') : (v ? 'Logged in: the banner opens Home (left) or Bommie Chat (right).' : 'Not logged in: the banner opens the iBlooming Login page.'));
   });
   document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => {
     const k = b.dataset.step; clearT(); closeSheet(); hideRep(); $('fiesta').classList.remove('on');
@@ -4676,7 +4685,7 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
   function msReset() { msDone = false; $('msSw').classList.remove('done'); $('msLb').textContent = 'Mission complete? Swipe right'; $('msKn').style.transform = ''; $('gj').classList.remove('on'); }
   function msComplete() {
     msDone = true; $('msSw').classList.add('done'); $('msLb').textContent = 'Great job, You’re Powered Up!';
-    bloom += 6; updBloom(); missionsDone = Math.max(missionsDone, 3); window.__barPending = true; nextMission(true);
+    bloom += 6; updBloom(); missionsDone = Math.min(6, missionsDone + 1); updMissions(); try { syncGuest(); } catch (e) {} window.__barPending = true; nextMission(true);
     setTimeout(() => { $('gj').classList.add('on'); clearTimeout(gjT); gjT = setTimeout(() => $('gj').classList.remove('on'), 3000); }, 350);
   }
   (() => {
@@ -4698,7 +4707,7 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
     const learn = [...mini.querySelectorAll('.h2-dm .h2-mr')].find(r => /Learn 5 Minutes/.test(r.textContent));
     if (done) {
       bub.innerHTML = 'Nice work on Stretch Reset! 🎉<br>Next up: Learn 5 Minutes.';
-      go.lastChild.textContent = 'Start Learn 5 Minutes'; go.removeAttribute('data-go'); go.setAttribute('data-toast', 'Learn 5 Minutes opens here. Finish it to reach 4 of 6.');
+      go.lastChild.textContent = 'Start Learn 5 Minutes'; go.removeAttribute('data-go'); go.setAttribute('data-toast', 'Learn 5 Minutes opens here. Finish it to add one more mission.');
       nxT.textContent = 'Learn 5 Minutes'; if (learn) nxI.src = learn.querySelector('img.i').src;
       $('h2Start').disabled = false; $('h2Start').textContent = 'Start';
     } else {
@@ -4790,33 +4799,37 @@ const POPS = [{"n": 1, "name": "Meet iBlooming", "title": "Yuk, Kenalan Sama iBl
     sc.scrollTo({ top: Math.max(secTop, cardBot - sc.clientHeight + 120), behavior: 'smooth' }); s.classList.remove('nudge'); void s.offsetWidth; s.classList.add('nudge');
     toast('Tap Shop on any pick to finish this mission.');
   };
-  mini.addEventListener('click', e => { const b = e.target.closest('.h2-pk .shop'); if (b && !bfmDone && loggedIn) bfmShop = true; }, true);
+  mini.addEventListener('click', e => { const b = e.target.closest('.h2-pk .shop'); if (b && !bfmDone) bfmShop = true; }, true);
   function bfmFinish() {
     bfmShop = false; bfmDone = true; mini.querySelectorAll('.h2-pk .shop.nudge').forEach(x => x.classList.remove('nudge'));
-    const row = $('bfmRow'); row.classList.add('done'); row.querySelector('img.c').src = CHECK;
+    ['bfmRow', 'gBfm'].forEach(id => { const row = $(id); if (row) { row.classList.add('done'); row.querySelector('img.c').src = CHECK; } });
     bfmT.forEach(clearTimeout); bfmT = [];
     if (ptsSeen('bfm')) return; ptsMark('bfm');
+    const pts = stack[stack.length - 1] === 'demo' ? $('gBfmPts') : $('bfmPts');
     bfmT.push(setTimeout(() => {
-      bloom += 8; updBloom(); missionsDone = Math.min(6, missionsDone + 1); window.__barPending = true; updMissions();
-      $('bfmPts').classList.add('on'); bfmT.push(setTimeout(() => $('bfmPts').classList.remove('on'), 1500));
+      bloom += 8; updBloom(); missionsDone = Math.min(6, missionsDone + 1); window.__barPending = true; updMissions(); try { syncGuest(); } catch (e) {}
+      pts.classList.add('on'); bfmT.push(setTimeout(() => pts.classList.remove('on'), 1500));
     }, 600));
   }
   const __closePL = closePL;
-  closePL = function () { __closePL(); if (bfmShop && stack[stack.length - 1] === 'home') bfmFinish(); };
+  closePL = function () { __closePL(); const top = stack[stack.length - 1]; if (bfmShop && (top === 'home' || top === 'demo')) bfmFinish(); };
 
 
   // ===== Guest home =====
 
   document.querySelectorAll('[data-sref]').forEach(el => { const s = document.querySelector(`[data-rid="${el.dataset.sref}"]`); if (s) el.src = s.src; });
   $('gAlfa').onclick = () => { go('login'); setTimeout(() => openSheet('shAlfa'), 320); };
-  $('gBfm').onclick = e => { e.stopPropagation(); const sc = $('gsScroll'), v = mini.querySelector('[data-v="demo"]'); const s = v.querySelector('[data-openpl="fresh"]'), card = s.closest('.h2-pk'), t = v.querySelector('.h2-picks'); const k = scr.getBoundingClientRect().width / scr.offsetWidth;
+  { const gp = $('bfmPts').cloneNode(true); gp.id = 'gBfmPts'; gp.classList.remove('on'); mini.querySelector('[data-v="demo"]').appendChild(gp); }
+  $('gBfm').onclick = e => { e.stopPropagation(); if (bfmDone) { toast('Done for today. Come back tomorrow for new picks!'); return; } const sc = $('gsScroll'), v = mini.querySelector('[data-v="demo"]'); const s = v.querySelector('[data-openpl="fresh"]'), card = s.closest('.h2-pk'), t = v.querySelector('.h2-picks'); const k = scr.getBoundingClientRect().width / scr.offsetWidth;
     const secTop = sc.scrollTop + (t.getBoundingClientRect().top - sc.getBoundingClientRect().top) / k, cardBot = sc.scrollTop + (card.getBoundingClientRect().bottom - sc.getBoundingClientRect().top) / k;
-    sc.scrollTo({ top: Math.max(secTop, cardBot - sc.clientHeight + 120), behavior: 'smooth' }); s.classList.remove('nudge'); void s.offsetWidth; s.classList.add('nudge'); toast('Tap Shop on any pick. Log in to collect the points.'); };
-  $('gStart').onclick = e => { e.stopPropagation(); go('mission'); };
+    sc.scrollTo({ top: Math.max(secTop, cardBot - sc.clientHeight + 120), behavior: 'smooth' }); s.classList.remove('nudge'); void s.offsetWidth; s.classList.add('nudge'); toast('Tap Shop on any pick to finish this mission.'); };
+  $('gStart').onclick = e => { e.stopPropagation(); if (!msDone) go('mission'); else toast('Learn 5 Minutes opens here. Finish it to reach ' + Math.min(6, missionsDone + 1) + ' of 6.'); };
   function syncGuest() {
     const h = mini.querySelector('[data-v="home"]'), g = mini.querySelector('[data-v="demo"]'); if (!h || !g) return;
     $('gCount').textContent = $('h2Count').textContent; setMBar($('gFill'), missionsDone);
     g.querySelector('.h2-st .bb p').innerHTML = h.querySelector('.h2-st .bb p').innerHTML; $('gGo').lastChild.textContent = $('h2Go').lastChild.textContent;
+    ['data-go', 'data-toast'].forEach(a => { const v = $('h2Go').getAttribute(a); if (v === null) $('gGo').removeAttribute(a); else $('gGo').setAttribute(a, v); });
+    g.querySelector('.h2-dm .nx .tx b').textContent = h.querySelector('.h2-dm .nx .tx b').textContent; g.querySelector('.h2-dm .nx .i').src = h.querySelector('.h2-dm .nx .i').src;
     g.querySelectorAll('[data-bloom]').forEach(x => x.textContent = Math.min(bloom, 100));
     try { const ga = $('gAv'); if (!ga.getAttribute('src')) ga.src = document.querySelector('#tTip .av img').src; } catch (e) {}
     try { const nk = (answers && answers.nick || '').trim(); $('gName').textContent = nk || 'David William'; } catch (e) {}
