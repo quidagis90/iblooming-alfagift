@@ -602,13 +602,13 @@ canvas#g{position:absolute;top:54px;left:0;width:390px;height:440px}
 .apop{position:absolute;inset:0;z-index:65;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
 .apop.on{opacity:1;visibility:visible;transition:opacity .25s}
 .apop .dim{position:absolute;inset:0;background:rgba(0,0,0,.72)}
-.apop .card{position:relative;width:280px;margin-top:40px;transform:scale(.92);transition:transform .32s cubic-bezier(.2,.9,.3,1.2)}
+.apop .card{position:relative;width:330px;margin-top:40px;transform:scale(.92);transition:transform .32s cubic-bezier(.2,.9,.3,1.2)}
 .apop.on .card{transform:none}
-.apop .img{display:block;width:280px;height:auto;border:0;padding:0;background:none;cursor:pointer}
-.apop .img img{display:block;width:280px;height:auto;pointer-events:none}
+.apop .img{display:block;width:330px;height:auto;border:0;padding:0;background:none;cursor:pointer}
+.apop .img img{display:block;width:330px;height:auto;pointer-events:none}
 .apop .x{position:absolute;right:-22px;top:-40px;width:30px;height:30px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
 .apop.must .x{display:none}
-.apop .img:focus,.apop .img:focus-visible{outline:none}
+.apop .img:focus,.apop .img:focus-visible,.apop .x:focus,.apop .x:focus-visible{outline:none}
 .oktoast{position:absolute;left:50%;bottom:70px;z-index:60;display:flex;align-items:center;gap:10px;padding:10px 20px;border-radius:50px;background:#2AB744;box-shadow:0 5px 20px rgba(0,0,0,.15);color:#fff;font:700 17px/20px var(--sf);letter-spacing:-.34px;white-space:nowrap;pointer-events:none;opacity:0;transform:translate(-50%,14px);transition:opacity .25s,transform .3s cubic-bezier(.2,.9,.3,1.2)}
 .oktoast.on{opacity:1;transform:translate(-50%,0)}
 .oktoast svg{width:36px;height:36px;flex:none}
